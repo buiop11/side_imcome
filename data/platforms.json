@@ -1,0 +1,61 @@
+[
+  {
+    "id": "b5198007-7694-461e-bad2-f7fba4563399",
+    "name": "쿠팡파트너스",
+    "min_payout": 10000,
+    "currency": "KRW"
+  },
+  {
+    "id": "22dff154-2e97-405c-984c-06390fcd564d",
+    "name": "애드포스트(네이버)",
+    "min_payout": 50000,
+    "currency": "KRW"
+  },
+  {
+    "id": "1ac6e46d-b680-440d-8187-f084b7411906",
+    "name": "애드센스(구글)",
+    "min_payout": 100000,
+    "currency": "USD"
+  },
+  {
+    "id": "f07b1895-ee27-4e56-82f1-686821aa4d96",
+    "name": "애드핏(카카오톡)",
+    "min_payout": 50000,
+    "currency": "KRW"
+  },
+  {
+    "id": "41c5a93c-2346-4701-89fe-d7caeb5ac677",
+    "name": "세시간전",
+    "min_payout": 50000,
+    "currency": "KRW"
+  },
+  {
+    "id": "c6ed256a-aeb7-417d-b36d-58f7b4add457",
+    "name": "유튜브",
+    "min_payout": 100,
+    "currency": "USD"
+  },
+  {
+    "id": "a6b57ae9-c0fc-48f1-9ad1-bddf82f5e885",
+    "name": "다이닝코드",
+    "min_payout": 1000,
+    "currency": "KRW"
+  },
+  {
+    "id": "8d7f39df-eb82-415d-b99e-30dc661044be",
+    "name": "해피캠퍼스",
+    "min_payout": 10000,
+    "currency": "KRW"
+  },
+  {
+    "id": "63ec3cc2-d70b-4c9f-a0ec-48fa90828aad",
+    "name": "서베이링크",
+    "min_payout": 5000,
+    "currency": "KRW"
+  },
+  {
+    "id": "ae42a6e0-a5b7-48ce-a522-af44a36cf37b",
+    "name": "네이버메이트",
+    "currency": "KRW"
+  }
+]

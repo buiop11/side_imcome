@@ -1,0 +1,19 @@
+# Ruff config — My Side-Hustle Tracker
+# Run:  ruff check .        (lint)
+#       ruff check --fix .  (autofix)
+#       ruff format .       (format)
+
+target-version = "py310"
+line-length = 100
+
+exclude = ["venv", ".venv", "data"]
+
+[lint]
+select = [
+    "E",   # pycodestyle errors
+    "F",   # pyflakes
+    "I",   # isort (import ordering)
+    "UP",  # pyupgrade
+    "B",   # flake8-bugbear
+    "C4",  # flake8-comprehensions
+]

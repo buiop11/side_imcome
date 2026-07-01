@@ -1,0 +1,62 @@
+[
+  {
+    "id": "5f4539f8-20eb-4fb3-957c-ce8bf12d1ba4",
+    "platform_name": "애드센스(구글)",
+    "amount": 10000.0,
+    "status": "입금완료",
+    "record_date": "2026-03-16",
+    "payout_date": "2026-03-16",
+    "memo": "",
+    "created_at": "2026-03-16T17:22:59.818387"
+  },
+  {
+    "id": "e9c6a8ea-a1ad-4338-9550-d2d2d642ff1c",
+    "platform_name": "쿠팡파트너스",
+    "amount": 25823.0,
+    "status": "입금완료",
+    "record_date": "2026-03-16",
+    "payout_date": "",
+    "memo": "",
+    "created_at": "2026-03-16T17:24:09.953548"
+  },
+  {
+    "id": "4aa942c2-a713-4d42-a885-8d6e14565139",
+    "platform_name": "네이버메이트",
+    "amount": 290100.0,
+    "record_date": "2026-06-25",
+    "memo": "- 6월 네이버메이트 선정 \n- 30만원에서 세금제외입금 완료",
+    "created_at": "2026-07-01T10:00:25.136430"
+  },
+  {
+    "id": "3773fccd-04ef-4fcd-aea3-14d21ccb0538",
+    "platform_name": "애드포스트(네이버)",
+    "amount": 73965.0,
+    "record_date": "2026-06-25",
+    "memo": "- 4,5월 네이버 블로그 광고수입",
+    "created_at": "2026-07-01T10:00:59.696123"
+  },
+  {
+    "id": "beb78d80-df75-4cc2-8fb6-b88982a6359f",
+    "platform_name": "서베이링크",
+    "amount": 5000.0,
+    "record_date": "2026-06-10",
+    "memo": "- 5월 설문지 금액 환전",
+    "created_at": "2026-07-01T10:02:18.013114"
+  },
+  {
+    "id": "d24dec7f-6618-48d5-b7f5-7d962fc94b17",
+    "platform_name": "애드포스트(네이버)",
+    "amount": 89015.0,
+    "record_date": "2026-04-24",
+    "memo": "- 2,3월 네이버블로그 광고",
+    "created_at": "2026-07-01T10:02:57.254428"
+  },
+  {
+    "id": "75e352cf-c857-48a3-bd7a-45ca58d3073e",
+    "platform_name": "애드포스트(네이버)",
+    "amount": 89273.0,
+    "record_date": "2026-02-25",
+    "memo": "- 5개월만 첫 정산 / 네이버 블로그 광고수익",
+    "created_at": "2026-07-01T10:03:46.451571"
+  }
+]
